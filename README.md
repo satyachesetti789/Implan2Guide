@@ -12,12 +12,11 @@ python3 -m http.server 8000
 
 ## Publish with GitHub Pages
 
-1. Create a new GitHub repository (public is simplest for GitHub Pages).
-2. Upload `index.html`, this `README.md`, `.nojekyll`, and `.github/workflows/pages.yml` to the repository's `main` branch.
-3. In the repository, open **Settings → Pages**. Set the source to **GitHub Actions**.
-4. The workflow deploys the site. Once it completes, the Pages URL appears under **Settings → Pages**.
+1. In the repository, open **Settings → Pages** and set the source to **GitHub Actions**.
+2. Push the site and `.github/workflows/pages.yml` to `main`, or run **Actions → Deploy static website to GitHub Pages → Run workflow**.
+3. After a successful deployment, the Pages URL appears under **Settings → Pages**.
 
-The workflow runs on pushes to `main` and can also be started manually from **Actions**.
+The workflow runs on pushes to `main` and can also be started manually. GitHub Pages availability for private repositories depends on the account plan; make the repository public or enable a plan that supports private Pages if required.
 
 ## Before going live
 
